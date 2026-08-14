@@ -1,0 +1,11 @@
+<odoo>
+    <record id="view_account_payment_form_inherit" model="ir.ui.view">
+        <field name="name">account.payment.form.inherit</field>
+        <field name="model">account.payment</field>
+        <field name="inherit_id" ref="account_payment_pro.view_account_payment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='counterpart_rate_gte1']" position="replace">
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -8,7 +8,7 @@
     "depends": [
         "account_payment_pro",
     ],
-    "data": [],
+    "data": ['views/account_payment_views.xml'],
     "installable": True,
     "application": False,
     "auto_install": False,
